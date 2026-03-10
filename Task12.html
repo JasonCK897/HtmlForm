@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            width: 20%;
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid grey;
+            
+        }   
+        th{
+            text-align: center;
+        }
+        td {
+            padding: 5px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            
+            <tr>
+                <th colspan="2"><h1>Create Account</h1></th>
+                <th></th>
+            </tr>
+
+           <tr>
+                <td><input type="text" placeholder="FirstName" name="fname" ></td>
+                <td><input type="text" placeholder="LastName" name="lname" ></td>
+           </tr> 
+
+           <tr>
+                <td colspan="2" >
+                    <select id="country" name="country">
+                        <option value="Ind">Indonesia</option>
+                        <option value="Eng">Amerika</option>
+                        <option value="Chn">China</option>
+                        <option value="Thai">Thailand</option>    
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><input type="email" placeholder="Email Address" name="email"></td>
+                <td><input type="text" placeholder="Phone Number" name="phone" ></td>
+           </tr>
+
+           <tr>
+                <td><input type="password" id="passcode" name="passcode" placeholder="Password"></td>
+                <td><input type="password" id="passcode" name="passcode" placeholder="Confirm Password"></td>
+           </tr>
+
+           <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="terms" name="terms" value="Terms & Condition">
+                    <label for="terms"> Terms & Condition </label>
+                </td>
+           </tr>
+        
+           <tr>
+                <td colspan="2" style="text-align: center;"><input type="button" value="Create"></td>
+           </tr>
+
+
+        </table>
+    </form>
+</body>
+</html>

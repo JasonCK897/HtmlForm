@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            width: 20%;
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid grey;
+            
+        }
+        th{
+            text-align: center;
+        }
+        td {
+            padding: 5px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            
+            <tr>
+                <th colspan="2"><h1>Employee Details</Details></h1></th>
+            </tr>
+
+            <tr>
+                <td colspan="2"><p>01. Personal Information</p></td>
+            </tr>
+
+           <tr> 
+                <td>
+                    <label for="Ename">Employee name *</label><br>
+                    <input type="text" placeholder="FirstName" name="Ename" >
+                </td>   
+
+                <td>
+                    <label for="lname">Last name</label><br>
+                    <input type="text" placeholder="LastName" name="lname" >
+                </td>
+           </tr> 
+
+           <tr>
+                <td>
+                    <label for="start-date">Starting Date</label><br>
+                    <input type="date" id="start-date" name="start-date">
+                </td>
+                <td>
+                    <label for="birthday">Birthday</label><br>
+                    <input type="date" id="birthday" name="birthday">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="emmployee-type">Employee Type</label> <br>
+                    <select id="employee-type" name="employee-type">
+                        <option value="t1">type 1</option>
+                        <option value="t2">type 2</option>
+                        <option value="t3">type 3</option>
+                        <option value="t4">type 4</option>    
+                    </select>
+                </td>
+
+                <td>
+                    <label for="gender">Gender</label><br>
+                    <input type="radio" id="male" name="gender" value="HTML">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="CSS" checked>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2"><p>02. Loccation</p></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="city">City</label><br>
+                    <input type="text" placeholder="City" name="city">
+                </td>
+                <td>
+                    <label for="state">State</label><br>
+                    <input type="text" placeholder="State" name="State" >
+                </td>
+           </tr>
+
+           <tr>
+                <td>
+                    <label for="Zip">Zip</label><br>
+                    <input type="text" id="Zip" name="Zip" placeholder="Zip">
+                </td>
+
+                <td>
+                    <label for="Address">Address</label><br>
+                    <textarea name="Address" rows="10" cols="30">Address</textarea>
+                </td>
+           </tr>
+
+           <tr>
+                <td colspan="2"><p>03. Contact Information</p></td>
+            </tr>
+
+           <tr>
+                <td>
+                    <label for="Phone"> Phone </label><br>
+                    <input type="text" placeholder="Phone" name="Phone" >
+                </td>
+
+                <td>
+                    <label for="Email"> Email </label><br>
+                    <input type="email" placeholder="Email" name="Email" >
+                </td>
+           </tr>
+        
+
+
+           <tr>
+                <td colspan="2" style="text-align: center;"><input type="button" value="Register"></td>
+           </tr>
+
+
+        </table>
+    </form>
+</body>
+</html>
